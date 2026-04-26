@@ -1,0 +1,2 @@
+National Privacy Commission. (2012). Republic Act No. 10173. https://privacy.gov.ph/ra-10173/
+PHP.net. (2024). Session security. https://www.php.net/manual/en/session.security.php
